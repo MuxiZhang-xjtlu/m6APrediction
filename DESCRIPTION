@@ -1,0 +1,13 @@
+Package: m6APrediction
+Title: m6A Site Prediction Using Random Forest
+Version: 1.0.0
+Depends: R (>= 3.5.0)
+Authors@R: 
+    person("Muxi", "Zhang", email = "Muxi.Zhang23@student.xjtlu.edu.cn", role = c("aut", "cre"))
+Description: Provides functions to encode DNA sequences and predict m6A methylation status using a pre-trained random forest model.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    randomForest
